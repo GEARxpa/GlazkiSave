@@ -1,0 +1,20 @@
+﻿<Window x:Class="ГлазкиSave.ChangePriorityWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Изменение приоритета" 
+        Width="300" Height="150" FontFamily="Century Gothic"
+        WindowStartupLocation="CenterOwner">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <TextBlock Text="Введите новый приоритет для выбранных агентов:" Margin="0,0,0,10"/>
+        <TextBox Name="PriorityTextBox" Grid.Row="1" FontSize="16" Margin="0,0,0,15"/>
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Content="OK" Width="75" Margin="0,0,10,0" Click="OkButton_Click" IsDefault="True"/>
+            <Button Content="Отмена" Width="auto" Click="CancelButton_Click" IsCancel="True"/>
+        </StackPanel>
+    </Grid>
+</Window>

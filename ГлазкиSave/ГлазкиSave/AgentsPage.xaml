@@ -1,0 +1,117 @@
+﻿<Page x:Class="ГлазкиSave.AgentsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:ГлазкиSave"
+      mc:Ignorable="d" 
+      d:DesignHeight="600" d:DesignWidth="1400" FontFamily="Century Gothic" IsVisibleChanged="AgentsPageVisibleChanged"
+      Title="AgentsPage">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="auto"></RowDefinition>
+        </Grid.RowDefinitions>
+        <WrapPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center">
+            <TextBlock Text="Введите для поиска" TextAlignment="Right" Margin="5" Width="auto" FontSize="15" VerticalAlignment="Center"></TextBlock>
+            <TextBox Name="TBoxSearch" TextChanged="TBoxSearch_TextChanged" Width="250" FontSize="15" VerticalAlignment="Center"></TextBox>
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="20,0,0,0">
+            </StackPanel>
+            <WrapPanel HorizontalAlignment="Center" Margin="10">
+                <StackPanel Orientation="Horizontal">
+                    <TextBlock Text="Сортировка" Margin="5" TextAlignment="Right" Width="auto" FontSize="15"></TextBlock>
+                    <ComboBox Name="SortBox" SelectionChanged="SortBox_SelectionChanged" 
+                  FontSize="15" Width="auto" Height="auto">
+                        <TextBlock>Без сортировки</TextBlock>
+                        <TextBlock>По названию от А до Я</TextBlock>
+                        <TextBlock>По названию от Я до А</TextBlock>
+                        <TextBlock>По возрастанию скидки</TextBlock>
+                        <TextBlock>По убыванию скидки</TextBlock>
+                        <TextBlock>По возрастанию приоритета</TextBlock>
+                        <TextBlock>По убыванию приоритета</TextBlock>
+                    </ComboBox>
+                </StackPanel>
+            </WrapPanel>
+            <WrapPanel HorizontalAlignment="Center" Margin="10">
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Left">
+                    <TextBlock Text="Фильтрация" Margin="5" TextAlignment="Right" Width="auto" FontSize="15"></TextBlock>
+                    <ComboBox Name="FiltBox" SelectionChanged="FiltBox_SelectionChanged" 
+                  FontSize="15" Width="auto" Height="auto">
+                        <TextBlock>Всё</TextBlock>
+                        <TextBlock>МФО</TextBlock>
+                        <TextBlock>ООО</TextBlock>
+                        <TextBlock>ЗАО</TextBlock>
+                        <TextBlock>МКК</TextBlock>
+                        <TextBlock>ОАО</TextBlock>
+                        <TextBlock>ПАО</TextBlock>
+                    </ComboBox>
+                </StackPanel>
+            </WrapPanel>
+            <Button Grid.Row="0" VerticalAlignment="Center" HorizontalAlignment="Center" Width="130" FontSize="15" Content="Добавить агента" Margin="10" Click="AgentAddButton"></Button>
+            <StackPanel Orientation="Horizontal" Margin="5">
+                <Button Name="ChangePriorityButton" Content="Изменить приоритет выбранных" Margin="5" Width="auto" Click="ChangePriorityForSelected_Click" Visibility="Collapsed" FontSize="15"/>
+            </StackPanel>
+        </WrapPanel>
+        <ListView Name="AgentListView" Grid.Row="1" ItemsSource="{Binding CurrentAgents}" SelectionMode="Extended" SelectionChanged="AgentListView_SelectionChanged">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <Grid Background="{Binding FonStyle}">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="auto"></ColumnDefinition>
+                            <ColumnDefinition Width="1125"></ColumnDefinition>
+                            <ColumnDefinition Width="200"></ColumnDefinition>
+                        </Grid.ColumnDefinitions>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="auto"/>
+                            <RowDefinition Height="auto"/>
+                            <RowDefinition Height="auto"/>
+                            <RowDefinition Height="auto"/>
+                        </Grid.RowDefinitions>
+                        <Image Width="150" Grid.Column="0" Grid.Row="0" Stretch="UniformToFill" HorizontalAlignment="Left" Margin="5">
+                            <Image.Source>
+                                <Binding Path="Logo">
+                                    <Binding.TargetNullValue>
+                                        <ImageSource>
+                                            img/picture.png
+                                        </ImageSource>
+                                    </Binding.TargetNullValue>
+                                </Binding>
+                            </Image.Source>
+                        </Image>
+                        <StackPanel Grid.Column="1">
+                            <WrapPanel>
+                                <TextBlock Text="{Binding Title}" FontSize="20"></TextBlock>
+                                <TextBlock Text="|" FontSize="20"></TextBlock>
+                                <TextBlock Text="{Binding AgentType.Title}" FontSize="20"></TextBlock>
+                            </WrapPanel>
+                            <TextBlock Text="{Binding Sales, StringFormat='Продаж за год: 0'}" Grid.Row="1" FontSize="20"></TextBlock>
+                            <TextBlock Text="{Binding Phone}" FontSize="20" Grid.Row="2"></TextBlock>
+                            <WrapPanel Grid.Row="3">
+                                <TextBlock Text="Приоритетность:" FontSize="20"></TextBlock>
+                                <TextBlock Text="{Binding Priority}" FontSize="20"></TextBlock>
+                            </WrapPanel>
+                        </StackPanel>
+                        <WrapPanel Grid.Column="2">
+                            <TextBlock Text="{Binding Discount}" FontSize="24" Grid.Row="1"></TextBlock>
+                            <TextBlock Text="%" FontSize="24" Grid.Row="1"></TextBlock>
+                        </WrapPanel>
+                        <Button Grid.Row="0" Grid.Column="2" Content="Редактировать" Margin="10" FontSize="20" Click="ChangeAgentButton_Click"></Button>
+                    </Grid>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+        <TextBlock Background="#FFE9F9" Grid.Row="2"></TextBlock>
+        <StackPanel Grid.Row="2" HorizontalAlignment="Right" Orientation="Horizontal">
+            <Button Name="LeftDirButton" Content="&lt;" Height="30" Width="30" Click="LeftDirButtonClick"></Button>
+            <ListBox FontSize="20" Name="PageListBox" MouseUp="PageListBoxMouseUp">
+                <ListBox.ItemsPanel>
+                    <ItemsPanelTemplate>
+                        <WrapPanel Orientation="Horizontal"></WrapPanel>
+                    </ItemsPanelTemplate>
+                </ListBox.ItemsPanel>
+            </ListBox>
+            <Button Name="RightDirButton" Content="&gt;" Height="30" Width="30" Click="RightDirButtonClick"></Button>
+        </StackPanel>
+    </Grid>
+</Page>

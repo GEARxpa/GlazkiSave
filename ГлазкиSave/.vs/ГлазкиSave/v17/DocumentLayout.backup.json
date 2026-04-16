@@ -1,0 +1,84 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\\u0413\u043B\u0430\u0437\u043A\u0438 save\\\u0413\u043B\u0430\u0437\u043A\u0438Save\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{007F0AED-9078-411E-8A90-84799153D5BC}|\u0413\u043B\u0430\u0437\u043A\u0438Save\\\u0413\u043B\u0430\u0437\u043A\u0438Save.csproj|c:\\\u0443\u0447\u0451\u0431\u0430\\\u043F\u0440\u043E\u0433\u0440\\\u0433\u043B\u0430\u0437\u043A\u0438 save\\\u0433\u043B\u0430\u0437\u043A\u0438save\\\u0433\u043B\u0430\u0437\u043A\u0438save\\agentspage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{007F0AED-9078-411E-8A90-84799153D5BC}|\u0413\u043B\u0430\u0437\u043A\u0438Save\\\u0413\u043B\u0430\u0437\u043A\u0438Save.csproj|solutionrelative:\u0433\u043B\u0430\u0437\u043A\u0438save\\agentspage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{007F0AED-9078-411E-8A90-84799153D5BC}|\u0413\u043B\u0430\u0437\u043A\u0438Save\\\u0413\u043B\u0430\u0437\u043A\u0438Save.csproj|C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\\u0413\u043B\u0430\u0437\u043A\u0438 save\\\u0413\u043B\u0430\u0437\u043A\u0438Save\\\u0433\u043B\u0430\u0437\u043A\u0438save\\agentspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{007F0AED-9078-411E-8A90-84799153D5BC}|\u0413\u043B\u0430\u0437\u043A\u0438Save\\\u0413\u043B\u0430\u0437\u043A\u0438Save.csproj|solutionrelative:\u0433\u043B\u0430\u0437\u043A\u0438save\\agentspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{007F0AED-9078-411E-8A90-84799153D5BC}|\u0413\u043B\u0430\u0437\u043A\u0438Save\\\u0413\u043B\u0430\u0437\u043A\u0438Save.csproj|C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\\u0413\u043B\u0430\u0437\u043A\u0438 save\\\u0413\u043B\u0430\u0437\u043A\u0438Save\\\u0433\u043B\u0430\u0437\u043A\u0438save\\addeditpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{007F0AED-9078-411E-8A90-84799153D5BC}|\u0413\u043B\u0430\u0437\u043A\u0438Save\\\u0413\u043B\u0430\u0437\u043A\u0438Save.csproj|solutionrelative:\u0433\u043B\u0430\u0437\u043A\u0438save\\addeditpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{007F0AED-9078-411E-8A90-84799153D5BC}|\u0413\u043B\u0430\u0437\u043A\u0438Save\\\u0413\u043B\u0430\u0437\u043A\u0438Save.csproj|C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\\u0413\u043B\u0430\u0437\u043A\u0438 save\\\u0413\u043B\u0430\u0437\u043A\u0438Save\\\u0433\u043B\u0430\u0437\u043A\u0438save\\addeditpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{007F0AED-9078-411E-8A90-84799153D5BC}|\u0413\u043B\u0430\u0437\u043A\u0438Save\\\u0413\u043B\u0430\u0437\u043A\u0438Save.csproj|solutionrelative:\u0433\u043B\u0430\u0437\u043A\u0438save\\addeditpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AgentsPage.xaml.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\\u0413\u043B\u0430\u0437\u043A\u0438 save\\\u0413\u043B\u0430\u0437\u043A\u0438Save\\\u0413\u043B\u0430\u0437\u043A\u0438Save\\AgentsPage.xaml.cs",
+              "RelativeDocumentMoniker": "\u0413\u043B\u0430\u0437\u043A\u0438Save\\AgentsPage.xaml.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\\u0413\u043B\u0430\u0437\u043A\u0438 save\\\u0413\u043B\u0430\u0437\u043A\u0438Save\\\u0413\u043B\u0430\u0437\u043A\u0438Save\\AgentsPage.xaml.cs",
+              "RelativeToolTip": "\u0413\u043B\u0430\u0437\u043A\u0438Save\\AgentsPage.xaml.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T09:02:56.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AgentsPage.xaml",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\\u0413\u043B\u0430\u0437\u043A\u0438 save\\\u0413\u043B\u0430\u0437\u043A\u0438Save\\\u0413\u043B\u0430\u0437\u043A\u0438Save\\AgentsPage.xaml",
+              "RelativeDocumentMoniker": "\u0413\u043B\u0430\u0437\u043A\u0438Save\\AgentsPage.xaml",
+              "ToolTip": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\\u0413\u043B\u0430\u0437\u043A\u0438 save\\\u0413\u043B\u0430\u0437\u043A\u0438Save\\\u0413\u043B\u0430\u0437\u043A\u0438Save\\AgentsPage.xaml",
+              "RelativeToolTip": "\u0413\u043B\u0430\u0437\u043A\u0438Save\\AgentsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-19T06:48:10.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddEditPage.xaml.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\\u0413\u043B\u0430\u0437\u043A\u0438 save\\\u0413\u043B\u0430\u0437\u043A\u0438Save\\\u0413\u043B\u0430\u0437\u043A\u0438Save\\AddEditPage.xaml.cs",
+              "RelativeDocumentMoniker": "\u0413\u043B\u0430\u0437\u043A\u0438Save\\AddEditPage.xaml.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\\u0413\u043B\u0430\u0437\u043A\u0438 save\\\u0413\u043B\u0430\u0437\u043A\u0438Save\\\u0413\u043B\u0430\u0437\u043A\u0438Save\\AddEditPage.xaml.cs",
+              "RelativeToolTip": "\u0413\u043B\u0430\u0437\u043A\u0438Save\\AddEditPage.xaml.cs",
+              "ViewState": "AgIAAOQAAAAAAAAAAAAIwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T13:36:42.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddEditPage.xaml",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\\u0413\u043B\u0430\u0437\u043A\u0438 save\\\u0413\u043B\u0430\u0437\u043A\u0438Save\\\u0413\u043B\u0430\u0437\u043A\u0438Save\\AddEditPage.xaml",
+              "RelativeDocumentMoniker": "\u0413\u043B\u0430\u0437\u043A\u0438Save\\AddEditPage.xaml",
+              "ToolTip": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\\u0413\u043B\u0430\u0437\u043A\u0438 save\\\u0413\u043B\u0430\u0437\u043A\u0438Save\\\u0413\u043B\u0430\u0437\u043A\u0438Save\\AddEditPage.xaml",
+              "RelativeToolTip": "\u0413\u043B\u0430\u0437\u043A\u0438Save\\AddEditPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T08:20:06.922Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
